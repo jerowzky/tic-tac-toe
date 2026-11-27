@@ -15,6 +15,7 @@
   --border: #deded4;
   --input: #d3d4c9;
 
+
   --ring: #03a271;
   --primary: #03a271;
   --primary-foreground: #ffffff;
@@ -36,6 +37,11 @@
   --muted-foreground: #a3aca2;
   --border: #364139;
   --input: #414d44;
+  --gradient: linear-gradient(
+    180deg,
+  var(--x) 0%,
+  var(--o) 100%
+  );
 
   --ring: #4fd9a8;
   --primary: #03a271;
@@ -65,7 +71,8 @@
   --color-destructive-foreground: var(--destructive-foreground);
   --color-x: var(--x);
   --color-o: var(--o);
-  --font-sans:
+
+    --font-sans:
     var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI",
     Roboto, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;

@@ -4,7 +4,7 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Cloud & Sunshine Tic-Tac-Toe",
+  title: "Cloud & Shine",
   description:
     "A playful two-player Tic-Tac-Toe game featuring cloud and sunshine characters.",
 };
