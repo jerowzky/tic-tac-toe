@@ -17,7 +17,9 @@ export function Header() {
           />
         </span>
         <div>
-          <h1 className="bg-x-o bg-clip-text text-xl min-[500px]:text-2xl font-bold tracking-tight text-transparent font-unbounded">Cloud & Shine</h1>
+        <h1 className="bg-gradient-to-r from-x to-o bg-clip-text text-xl font-bold tracking-tight text-transparent font-unbounded min-[500px]:text-2xl">
+          Cloud & Shine
+        </h1>          
           <p className="font-unbounded text-xs min-[500px]:text-sm text-muted-foreground">
             Cloud &amp; sunshine, line up three!
           </p>
